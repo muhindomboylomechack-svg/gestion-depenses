@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Gestion des Dépenses Pro</title>
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Librairie Chart.js pour le graphique -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<div class="container">
+
+    <div class="header">
+        <h1>💰 Gestion des Dépenses</h1>
+        <button id="darkModeToggle">🌙 Mode Sombre</button>
+    </div>
+
+    <!-- SECTION BUDGET -->
+    <div class="budget-section">
+        <input type="number" id="budget" placeholder="Définir budget mensuel">
+        <button onclick="setBudget()">Définir</button>
+    </div>
+
+    <p>Budget : <span id="budget-value">0</span> $</p>
+    <p>Utilisé : <span id="percentage">0</span>%</p>
+
+    <div class="progress-bar">
+        <div id="progress"></div>
+    </div>
+
+    <!-- FILTRE -->
+    <select id="filter-category">
+        <option value="all">Toutes les catégories</option>
+        <option value="Alimentation">Alimentation</option>
+        <option value="Transport">Transport</option>
+        <option value="Loisirs">Loisirs</option>
+        <option value="Autres">Autres</option>
+    </select>
+
+    <!-- FORMULAIRE -->
+    <form id="expense-form">
+        <input type="number" id="amount" placeholder="Montant" required>
+
+        <select id="category" required>
+            <option value="">Choisir catégorie</option>
+            <option value="Alimentation">Alimentation</option>
+            <option value="Transport">Transport</option>
+            <option value="Loisirs">Loisirs</option>
+            <option value="Autres">Autres</option>
+        </select>
+
+        <input type="date" id="date" required>
+
+        <button type="submit">Ajouter / Modifier</button>
+    </form>
+
+    <h2>Total : <span id="total">0</span> $</h2>
+
+    <ul id="expense-list"></ul>
+
+    <!-- GRAPHIQUE -->
+    <canvas id="expenseChart"></canvas>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
+

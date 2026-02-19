@@ -1,0 +1,125 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body centré proprement */
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(to right, #667eea, #bebdbe);
+    min-height: 100vh;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    padding: 20px;
+}
+
+/* Conteneur principal UNIQUE */
+.container {
+    background: white;
+    width: 100%;
+    max-width: 600px;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 20px 50px rgba(0,0,0,0.2);
+}
+
+/* Header */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+/* Form */
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin-top: 15px;
+}
+
+input, select, button {
+    padding: 12px;
+    border-radius: 10px;
+    border: none;
+    font-size: 14px;
+}
+
+/* Boutons */
+button {
+    background: #667eea;
+    color: white;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.02);
+    opacity: 0.9;
+}
+
+/* Liste */
+ul {
+    list-style: none;
+    margin-top: 15px;
+}
+
+li {
+    background: #f1f1f1;
+    padding: 10px;
+    margin-top: 8px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+}
+
+/* Boutons actions */
+.delete-btn {
+    background: red;
+    color: white;
+    border-radius: 5px;
+    padding: 5px 8px;
+}
+
+.edit-btn {
+    background: orange;
+    color: white;
+    border-radius: 5px;
+    padding: 5px 8px;
+    margin-right: 5px;
+}
+
+/* Barre progression */
+.progress-bar {
+    height: 15px;
+    background: #ddd;
+    border-radius: 10px;
+    margin: 10px 0;
+}
+
+#progress {
+    height: 100%;
+    width: 0%;
+    background: green;
+    border-radius: 10px;
+}
+
+/* DARK MODE */
+.dark-mode {
+    background: #1e1e1e;
+}
+
+.dark-mode .container {
+    background: #2c2c2c;
+    color: white;
+}
+
+.dark-mode li {
+    background: #444;
+}
